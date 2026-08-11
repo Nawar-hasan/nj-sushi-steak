@@ -1,16 +1,27 @@
-# Project audit
+# N&J Website V2 — project audit
 
-Generated: 2026-08-11
+## Visual direction
+- Public pages no longer depend on brand-book screenshots or unfinished-site photos as the main visual language.
+- Cinematic premium food / hospitality photography is centralized in `lib/media.ts`.
+- Hero combines editorial photography, 3D fire/sea composition, gradients, noise, glow and motion.
+- Signature cards are photographic and use controlled luxury overlays.
+- Story page renders the identity natively in HTML/CSS rather than showing screenshots of the brand book.
+- N&J Coffee has a dedicated cinematic visual treatment.
+- Menu has a photographic hero and category-specific visual banner.
 
-## Completed checks
+## Brand / UX
+- Gold remains an accent rather than a large background color.
+- Charcoal/black, brass, fire burgundy, sea teal and warm ivory remain the core visual system.
+- RTL Arabic and LTR English architecture is retained.
+- Navigation, loader, page framing, ambient backgrounds and section hierarchy were refined.
 
-- TS/TSX syntax transpilation check: **33 files, 0 syntax errors**.
-- Referenced `/brand/*` and `/photos/*` public assets: **all present**.
-- `package.json`: valid JSON.
-- Internal master business book inside `/public`: **not present** (intentional privacy protection).
-- Arabic and English routes are separated under `/ar` and `/en`; Arabic pages use RTL and English pages use LTR.
-- SEO routes exist: `/robots.txt`, `/sitemap.xml`, `/llms.txt`, `/api/knowledge`, `/api/menu`, `/api/health`.
+## SEO / product architecture retained
+- Localized metadata and canonical/hreflang structure.
+- Restaurant / breadcrumb / article JSON-LD.
+- robots.ts, sitemap.ts, llms.txt and knowledge/menu APIs.
+- Ask N&J concierge and reservation flow retained.
 
-## Build note
-
-The execution environment used to generate this project could not resolve `registry.npmjs.org` (DNS `EAI_AGAIN`), so a full `npm install && npm run build` could not be executed here. The source files were syntax-checked locally with TypeScript 5.8.3. Vercel/GitHub deployment will install dependencies normally when internet access is available.
+## Validation
+- TypeScript parser check shows no JSX/syntax errors in the V2 changes.
+- A pre-existing strict-null issue in the Journal article route was corrected.
+- Full dependency build should be run after `npm install` locally or by Vercel.

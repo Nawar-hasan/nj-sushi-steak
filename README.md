@@ -140,3 +140,12 @@ On or immediately after opening:
 ---
 
 **Brand line:** FIRE. SEA. N&J.
+
+## Visual upgrade V2
+
+The public-facing pages no longer use brand-book screenshots or unfinished-site photos as large editorial visuals. V2 uses cinematic food / hospitality photography, layered gradients, native brand UI, richer motion and a more refined premium-casual art direction.
+
+### Editorial photography
+The V2 build references free-to-use Unsplash photography in the website experience. Source links are centralized in `lib/media.ts` so they can be replaced later with original N&J photography after the restaurant shoot.
+
+For production after opening, replace stock/editorial mood imagery with original N&J photography while keeping the same crops and visual treatment. This is better for authenticity and local SEO.
