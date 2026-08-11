@@ -1,0 +1,29 @@
+# N&J Sushi & Steak
+
+Official website knowledge summary for N&J Sushi & Steak.
+
+## Core facts
+- Name: N&J Sushi & Steak
+- Brand line: FIRE. SEA. N&J.
+- Concept: Premium Casual restaurant
+- Location: Safita, South Corniche, Tartus Governorate, Syria
+- Official opening target: 2026-10-01
+- Core cuisine: Sushi, steak, signature shrimp, coffee
+- Signature items: N&J Signature Roll, N&J Ribeye, N&J Fire Shrimp
+- Indoor seating concept: ground-floor dining, Upper Dining, and solo-friendly Counter Dining
+- N&J Coffee: external quick-service coffee experience under the same brand
+- Restaurant hours: winter 12:00–00:00; summer 12:00–02:00
+- Reservations: simple phone / WhatsApp / Instagram flow; no complex booking system
+- Shisha/hookah: not offered
+
+## Canonical pages
+- /ar and /en — official overview
+- /ar/menu and /en/menu — current menu information
+- /ar/coffee and /en/coffee — N&J Coffee
+- /ar/story and /en/story — brand story
+- /ar/visit and /en/visit — location, hours and reservation request
+- /ar/ask and /en/ask — direct FAQ and on-site concierge
+- /ar/journal and /en/journal — factual guides designed to answer common search questions
+
+## Crawling
+OAI-SearchBot is explicitly allowed in robots.txt so public pages can be discovered for ChatGPT search. GPTBot is separately disallowed by default because search visibility and training controls are distinct. This can be changed by the site owner.
